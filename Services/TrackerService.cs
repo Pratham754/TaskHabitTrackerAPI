@@ -1,20 +1,11 @@
 using Microsoft.EntityFrameworkCore;
 using TaskHabitTracker.Api.Data;
 using TaskHabitTracker.Api.Models;
+using TaskHabitTracker.Api.Services.Interfaces;
 
 namespace TaskHabitTracker.Api.Services;
 
-public interface ITrackerService
-{
-    Task<TaskItem> CreateTaskAsync(int userId, string title);
-    Task<List<TaskItem>> GetTasksAsync(int userId);
-    Task CompleteTaskAsync(int userId, int taskId);
-    Task DeleteTaskAsync(int userId, int taskId);
 
-    Task<Habit> CreateHabitAsync(int userId, string name);
-    Task<List<Habit>> GetHabitsAsync(int userId);
-    Task LogHabitAsync(int userId, int habitId, DateTime date);
-}
 
 public class TrackerService(AppDbContext context) : ITrackerService
 {

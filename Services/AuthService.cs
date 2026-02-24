@@ -6,14 +6,10 @@ using System.Security.Cryptography;
 using System.Text;
 using TaskHabitTracker.Api.Data;
 using TaskHabitTracker.Api.Models;
+using TaskHabitTracker.Api.Services.Interfaces;
 
 namespace TaskHabitTracker.Api.Services;
 
-public interface IAuthService
-{
-    Task<string> RegisterAsync(string email, string password, string name);
-    Task<string?> LoginAsync(string email, string password);
-}
 
 public class AuthService(AppDbContext context, IConfiguration config) : IAuthService
 {

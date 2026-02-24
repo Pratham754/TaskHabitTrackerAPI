@@ -5,6 +5,7 @@ using Microsoft.OpenApi.Models;
 using System.Text;
 using TaskHabitTracker.Api.Data;
 using TaskHabitTracker.Api.Services;
+using TaskHabitTracker.Api.Services.Interfaces;
 
 var builder = WebApplication.CreateBuilder(args);
 
