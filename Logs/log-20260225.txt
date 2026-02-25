@@ -1,0 +1,943 @@
+2026-02-25 09:28:46.787 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-02-25 09:28:46.894 +05:30 [DBG] Hosting starting
+2026-02-25 09:28:46.920 +05:30 [INF] User profile is available. Using 'C:\Users\cprat\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-25 09:28:46.931 +05:30 [DBG] Reading data from file 'C:\Users\cprat\AppData\Local\ASP.NET\DataProtection-Keys\key-d7f99a73-c502-4158-bbbb-0e604050073f.xml'.
+2026-02-25 09:28:46.943 +05:30 [DBG] Found key {d7f99a73-c502-4158-bbbb-0e604050073f}.
+2026-02-25 09:28:46.956 +05:30 [DBG] Considering key {d7f99a73-c502-4158-bbbb-0e604050073f} with expiration date 2026-05-24 09:37:22Z as default key.
+2026-02-25 09:28:46.960 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-02-25 09:28:46.961 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-02-25 09:28:46.963 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-02-25 09:28:46.966 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-02-25 09:28:46.967 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-02-25 09:28:46.968 +05:30 [DBG] Using key {d7f99a73-c502-4158-bbbb-0e604050073f} as the default key.
+2026-02-25 09:28:46.969 +05:30 [DBG] Key ring with default key {d7f99a73-c502-4158-bbbb-0e604050073f} was loaded during application startup.
+2026-02-25 09:28:47.022 +05:30 [DBG] Middleware configuration started with options: {AllowedHosts = *, AllowEmptyHosts = True, IncludeFailureMessage = True}
+2026-02-25 09:28:47.024 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-02-25 09:28:47.040 +05:30 [INF] Now listening on: http://localhost:5291
+2026-02-25 09:28:47.040 +05:30 [DBG] Loaded hosting startup assembly TaskHabitTracker.Api
+2026-02-25 09:28:47.040 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-25 09:28:47.040 +05:30 [INF] Hosting environment: Development
+2026-02-25 09:28:47.040 +05:30 [INF] Content root path: D:\Pratham\Capgemini Training\APIProject\TaskHabitTracker\TaskHabitTracker.Api
+2026-02-25 09:28:47.041 +05:30 [DBG] Hosting started
+2026-02-25 09:29:31.484 +05:30 [DBG] Connection id "0HNJK493S4UG8" accepted.
+2026-02-25 09:29:31.490 +05:30 [DBG] Connection id "0HNJK493S4UG9" accepted.
+2026-02-25 09:29:31.492 +05:30 [DBG] Connection id "0HNJK493S4UG9" started.
+2026-02-25 09:29:31.493 +05:30 [DBG] Connection id "0HNJK493S4UG8" started.
+2026-02-25 09:29:31.568 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5291/ - null null
+2026-02-25 09:29:31.605 +05:30 [DBG] No candidates found for the request path '/'
+2026-02-25 09:29:31.607 +05:30 [DBG] Request did not match any endpoints
+2026-02-25 09:29:31.648 +05:30 [DBG] The request path  does not match the path filter
+2026-02-25 09:29:31.649 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-02-25 09:29:31.710 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-02-25 09:29:31.720 +05:30 [DBG] Connection id "0HNJK493S4UG9" completed keep alive response.
+2026-02-25 09:29:31.723 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5291/ - 404 0 null 159.9209ms
+2026-02-25 09:29:31.725 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5291/, Response status code: 404
+2026-02-25 09:29:31.825 +05:30 [DBG] Connection id "0HNJK493S4UG8" received FIN.
+2026-02-25 09:29:31.825 +05:30 [DBG] Connection id "0HNJK493S4UG9" received FIN.
+2026-02-25 09:29:31.828 +05:30 [DBG] Connection id "0HNJK493S4UG9" disconnecting.
+2026-02-25 09:29:31.828 +05:30 [DBG] Connection id "0HNJK493S4UG8" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-25 09:29:31.828 +05:30 [DBG] Connection id "0HNJK493S4UG9" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-25 09:29:31.829 +05:30 [DBG] Connection id "0HNJK493S4UG8" disconnecting.
+2026-02-25 09:29:31.832 +05:30 [DBG] Connection id "0HNJK493S4UG8" stopped.
+2026-02-25 09:29:31.836 +05:30 [DBG] Connection id "0HNJK493S4UG9" stopped.
+2026-02-25 09:29:36.328 +05:30 [DBG] Connection id "0HNJK493S4UGA" accepted.
+2026-02-25 09:29:36.329 +05:30 [DBG] Connection id "0HNJK493S4UGA" started.
+2026-02-25 09:29:36.330 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5291/swagger/index.html - null null
+2026-02-25 09:29:36.331 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-02-25 09:29:36.331 +05:30 [DBG] Request did not match any endpoints
+2026-02-25 09:29:36.441 +05:30 [DBG] Connection id "0HNJK493S4UGA" completed keep alive response.
+2026-02-25 09:29:36.441 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5291/swagger/index.html - 200 null text/html;charset=utf-8 110.6903ms
+2026-02-25 09:29:36.753 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5291/swagger/v1/swagger.json - null null
+2026-02-25 09:29:36.753 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-02-25 09:29:36.754 +05:30 [DBG] Request did not match any endpoints
+2026-02-25 09:29:36.771 +05:30 [DBG] Executing API description provider 'EndpointMetadataApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0.
+2026-02-25 09:29:36.771 +05:30 [DBG] Executing API description provider 'DefaultApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0.
+2026-02-25 09:29:36.989 +05:30 [DBG] Connection id "0HNJK493S4UGA" completed keep alive response.
+2026-02-25 09:29:36.989 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5291/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 235.7008ms
+2026-02-25 09:29:58.118 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5291/api/Auth/register - application/json 80
+2026-02-25 09:29:58.130 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Auth/register'
+2026-02-25 09:29:58.131 +05:30 [DBG] Endpoint 'TaskHabitTracker.Api.Controllers.AuthController.Register (TaskHabitTracker.Api)' with route pattern 'api/Auth/register' is valid for the request path '/api/Auth/register'
+2026-02-25 09:29:58.136 +05:30 [DBG] Request matched endpoint 'TaskHabitTracker.Api.Controllers.AuthController.Register (TaskHabitTracker.Api)'
+2026-02-25 09:29:58.138 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-25 09:29:58.142 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-02-25 09:29:58.144 +05:30 [INF] Executing endpoint 'TaskHabitTracker.Api.Controllers.AuthController.Register (TaskHabitTracker.Api)'
+2026-02-25 09:29:58.202 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(TaskHabitTracker.Api.DTOs.Auth.RegisterRequestDto) on controller TaskHabitTracker.Api.Controllers.AuthController (TaskHabitTracker.Api).
+2026-02-25 09:29:58.205 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-25 09:29:58.205 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-25 09:29:58.206 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-25 09:29:58.207 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-25 09:29:58.207 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-25 09:29:58.209 +05:30 [DBG] Executing controller factory for controller TaskHabitTracker.Api.Controllers.AuthController (TaskHabitTracker.Api)
+2026-02-25 09:29:58.482 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-02-25 09:29:58.510 +05:30 [DBG] Executed controller factory for controller TaskHabitTracker.Api.Controllers.AuthController (TaskHabitTracker.Api)
+2026-02-25 09:29:58.519 +05:30 [DBG] Attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.RegisterRequestDto' ...
+2026-02-25 09:29:58.523 +05:30 [DBG] Attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.RegisterRequestDto' using the name '' in request data ...
+2026-02-25 09:29:58.525 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-02-25 09:29:58.570 +05:30 [DBG] Connection id "0HNJK493S4UGA", Request id "0HNJK493S4UGA:00000003": started reading request body.
+2026-02-25 09:29:58.570 +05:30 [DBG] Connection id "0HNJK493S4UGA", Request id "0HNJK493S4UGA:00000003": done reading request body.
+2026-02-25 09:29:58.588 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'TaskHabitTracker.Api.DTOs.Auth.RegisterRequestDto'
+2026-02-25 09:29:58.588 +05:30 [DBG] Done attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.RegisterRequestDto'.
+2026-02-25 09:29:58.589 +05:30 [DBG] Done attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.RegisterRequestDto'.
+2026-02-25 09:29:58.589 +05:30 [DBG] Attempting to validate the bound parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.RegisterRequestDto' ...
+2026-02-25 09:29:58.623 +05:30 [DBG] Done attempting to validate the bound parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.RegisterRequestDto'.
+2026-02-25 09:29:58.629 +05:30 [INF] Register endpoint called for Email email@email.com
+2026-02-25 09:29:58.634 +05:30 [INF] Register attempt for Email email@email.com
+2026-02-25 09:30:00.069 +05:30 [DBG] Entity Framework Core 10.0.3 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:10.0.3' with options: EngineType=SqlServer 
+2026-02-25 09:30:00.208 +05:30 [DBG] Compiling query expression: 
+'DbSet<User>()
+    .Any(u => u.Email == @email)'
+2026-02-25 09:30:00.840 +05:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: SingleQueryingEnumerable.Create<bool>(
+        relationalQueryContext: (RelationalQueryContext)queryContext, 
+        relationalCommandResolver: parameters => [LIFTABLE Constant: RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Users AS u
+                WHERE u.Email == @email)) | Resolver: c => new RelationalCommandCache(
+            c.Dependencies.MemoryCache, 
+            c.RelationalDependencies.QuerySqlGeneratorFactory, 
+            c.RelationalDependencies.RelationalParameterBasedSqlProcessorFactory, 
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Users AS u
+                WHERE u.Email == @email), 
+            False, 
+            MultipleParameters
+        )].GetRelationalCommandTemplate(parameters), 
+        readerColumns: null, 
+        shaper: (queryContext, dataReader, resultContext, resultCoordinator) => 
+        {
+            bool? value1;
+            value1 = dataReader.IsDBNull(0) ? default(bool?) : (bool?)dataReader.GetBoolean(0);
+            return (bool)value1;
+        }, 
+        contextType: TaskHabitTracker.Api.Data.AppDbContext, 
+        standAloneStateManager: False, 
+        detailedErrorsEnabled: False, 
+        threadSafetyChecksEnabled: True), 
+    cancellationToken: queryContext.CancellationToken)'
+2026-02-25 09:30:00.979 +05:30 [DBG] Creating DbConnection.
+2026-02-25 09:30:01.006 +05:30 [DBG] Created DbConnection. (28ms).
+2026-02-25 09:30:01.010 +05:30 [DBG] Opening connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:01.398 +05:30 [DBG] Opened connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:01.405 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-25 09:30:01.427 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (14ms).
+2026-02-25 09:30:01.445 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (40ms).
+2026-02-25 09:30:01.462 +05:30 [DBG] Executing DbCommand [Parameters=[@email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[Email] = @email) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-25 09:30:01.710 +05:30 [INF] Executed DbCommand (243ms) [Parameters=[@email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[Email] = @email) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-25 09:30:01.765 +05:30 [DBG] Closing data reader to 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:01.779 +05:30 [DBG] A data reader for 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' is being disposed after spending 58ms reading results.
+2026-02-25 09:30:01.795 +05:30 [DBG] Closing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:01.807 +05:30 [DBG] Closed connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' (11ms).
+2026-02-25 09:30:01.887 +05:30 [DBG] 'AppDbContext' generated a temporary value for the property 'User.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:30:01.999 +05:30 [DBG] Context 'AppDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:30:02.004 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-02-25 09:30:02.022 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-02-25 09:30:02.037 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-02-25 09:30:02.185 +05:30 [DBG] Opening connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:02.187 +05:30 [DBG] Opened connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:02.193 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-25 09:30:02.193 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:30:02.193 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:30:02.193 +05:30 [DBG] Executing DbCommand [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [Name], [PasswordHash])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2026-02-25 09:30:02.247 +05:30 [INF] Executed DbCommand (54ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [Name], [PasswordHash])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2);
+2026-02-25 09:30:02.271 +05:30 [DBG] The foreign key property 'User.Id' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-02-25 09:30:02.284 +05:30 [DBG] Closing data reader to 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:02.284 +05:30 [DBG] A data reader for 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' is being disposed after spending 37ms reading results.
+2026-02-25 09:30:02.286 +05:30 [DBG] Closing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:02.286 +05:30 [DBG] Closed connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' (0ms).
+2026-02-25 09:30:02.313 +05:30 [DBG] An entity of type 'User' tracked by 'AppDbContext' changed state from '"Added"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:30:02.316 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-02-25 09:30:02.317 +05:30 [INF] User registered successfully. UserId 4
+2026-02-25 09:30:02.377 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-02-25 09:30:02.380 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-25 09:30:02.380 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-25 09:30:02.380 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-25 09:30:02.382 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-25 09:30:02.382 +05:30 [INF] Executing CreatedResult, writing value of type 'TaskHabitTracker.Api.DTOs.Auth.AuthResponseDto'.
+2026-02-25 09:30:02.409 +05:30 [INF] Executed action TaskHabitTracker.Api.Controllers.AuthController.Register (TaskHabitTracker.Api) in 4196.9299ms
+2026-02-25 09:30:02.410 +05:30 [INF] Executed endpoint 'TaskHabitTracker.Api.Controllers.AuthController.Register (TaskHabitTracker.Api)'
+2026-02-25 09:30:02.413 +05:30 [DBG] Connection id "0HNJK493S4UGA" completed keep alive response.
+2026-02-25 09:30:02.416 +05:30 [DBG] 'AppDbContext' disposed.
+2026-02-25 09:30:02.421 +05:30 [DBG] Disposing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:02.423 +05:30 [DBG] Disposed connection to database '' on server '' (2ms).
+2026-02-25 09:30:02.424 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5291/api/Auth/register - 201 null application/json; charset=utf-8 4305.9093ms
+2026-02-25 09:30:25.349 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5291/api/Auth/login - application/json 56
+2026-02-25 09:30:25.353 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Auth/login'
+2026-02-25 09:30:25.353 +05:30 [DBG] Endpoint 'TaskHabitTracker.Api.Controllers.AuthController.Login (TaskHabitTracker.Api)' with route pattern 'api/Auth/login' is valid for the request path '/api/Auth/login'
+2026-02-25 09:30:25.353 +05:30 [DBG] Request matched endpoint 'TaskHabitTracker.Api.Controllers.AuthController.Login (TaskHabitTracker.Api)'
+2026-02-25 09:30:25.353 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-25 09:30:25.371 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-02-25 09:30:25.371 +05:30 [INF] Executing endpoint 'TaskHabitTracker.Api.Controllers.AuthController.Login (TaskHabitTracker.Api)'
+2026-02-25 09:30:25.388 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto) on controller TaskHabitTracker.Api.Controllers.AuthController (TaskHabitTracker.Api).
+2026-02-25 09:30:25.389 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-25 09:30:25.389 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-25 09:30:25.389 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-25 09:30:25.389 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-25 09:30:25.389 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-25 09:30:25.389 +05:30 [DBG] Executing controller factory for controller TaskHabitTracker.Api.Controllers.AuthController (TaskHabitTracker.Api)
+2026-02-25 09:30:25.391 +05:30 [DBG] Executed controller factory for controller TaskHabitTracker.Api.Controllers.AuthController (TaskHabitTracker.Api)
+2026-02-25 09:30:25.392 +05:30 [DBG] Attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto' ...
+2026-02-25 09:30:25.392 +05:30 [DBG] Attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto' using the name '' in request data ...
+2026-02-25 09:30:25.392 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-02-25 09:30:25.394 +05:30 [DBG] Connection id "0HNJK493S4UGA", Request id "0HNJK493S4UGA:00000004": started reading request body.
+2026-02-25 09:30:25.394 +05:30 [DBG] Connection id "0HNJK493S4UGA", Request id "0HNJK493S4UGA:00000004": done reading request body.
+2026-02-25 09:30:25.395 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto'
+2026-02-25 09:30:25.395 +05:30 [DBG] Done attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto'.
+2026-02-25 09:30:25.395 +05:30 [DBG] Done attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto'.
+2026-02-25 09:30:25.395 +05:30 [DBG] Attempting to validate the bound parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto' ...
+2026-02-25 09:30:25.397 +05:30 [DBG] Done attempting to validate the bound parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto'.
+2026-02-25 09:30:25.399 +05:30 [INF] Login endpoint called for Email email@email.com
+2026-02-25 09:30:25.401 +05:30 [INF] Login attempt for Email email@email.com
+2026-02-25 09:30:25.543 +05:30 [DBG] Entity Framework Core 10.0.3 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:10.0.3' with options: EngineType=SqlServer 
+2026-02-25 09:30:25.546 +05:30 [DBG] Compiling query expression: 
+'DbSet<User>()
+    .FirstOrDefault(u => u.Email == @email)'
+2026-02-25 09:30:25.659 +05:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<User>(
+    asyncEnumerable: SingleQueryingEnumerable.Create<User>(
+        relationalQueryContext: (RelationalQueryContext)queryContext, 
+        relationalCommandResolver: parameters => [LIFTABLE Constant: RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IPropertyBase, int> { [Property: User.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: User.Email (string) Required, 1], [Property: User.Name (string) Required, 2], [Property: User.PasswordHash (string) Required, 3] }
+            SELECT TOP(1) u.Id, u.Email, u.Name, u.PasswordHash
+            FROM Users AS u
+            WHERE u.Email == @email) | Resolver: c => new RelationalCommandCache(
+            c.Dependencies.MemoryCache, 
+            c.RelationalDependencies.QuerySqlGeneratorFactory, 
+            c.RelationalDependencies.RelationalParameterBasedSqlProcessorFactory, 
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IPropertyBase, int> { [Property: User.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: User.Email (string) Required, 1], [Property: User.Name (string) Required, 2], [Property: User.PasswordHash (string) Required, 3] }
+            SELECT TOP(1) u.Id, u.Email, u.Name, u.PasswordHash
+            FROM Users AS u
+            WHERE u.Email == @email, 
+            False, 
+            MultipleParameters
+        )].GetRelationalCommandTemplate(parameters), 
+        readerColumns: null, 
+        shaper: (queryContext, dataReader, resultContext, resultCoordinator) => 
+        {
+            User entity;
+            entity = 
+            {
+                MaterializationContext materializationContext1;
+                IEntityType entityType1;
+                User instance1;
+                InternalEntityEntry entry1;
+                bool hasNullKey1;
+                materializationContext1 = new MaterializationContext(
+                    [LIFTABLE Constant: ValueBuffer | Resolver: _ => (object)ValueBuffer.Empty], 
+                    queryContext.Context
+                );
+                instance1 = default(User);
+                entry1 = queryContext.TryGetEntry(
+                    key: [LIFTABLE Constant: Key: User.Id PK | Resolver: c => c.Dependencies.Model.FindEntityType("TaskHabitTracker.Api.Models.User").FindPrimaryKey()], 
+                    keyValues: new object[]{ (object)dataReader.GetInt32(0) }, 
+                    throwOnNullKey: True, 
+                    hasNullKey: hasNullKey1);
+                !(hasNullKey1) ? entry1 != default(InternalEntityEntry) ? 
+                {
+                    entityType1 = entry1.EntityType;
+                    return instance1 = (User)entry1.Entity;
+                } : 
+                {
+                    ISnapshot shadowSnapshot1;
+                    shadowSnapshot1 = [LIFTABLE Constant: Snapshot | Resolver: _ => Snapshot.Empty];
+                    entityType1 = [LIFTABLE Constant: EntityType: User | Resolver: namelessParameter{0} => namelessParameter{0}.Dependencies.Model.FindEntityType("TaskHabitTracker.Api.Models.User")];
+                    instance1 = switch (entityType1)
+                    {
+                        case [LIFTABLE Constant: EntityType: User | Resolver: namelessParameter{1} => namelessParameter{1}.Dependencies.Model.FindEntityType("TaskHabitTracker.Api.Models.User")]: 
+                            {
+                                return 
+                                {
+                                    User instance;
+                                    instance = new User();
+                                    instance.<Id>k__BackingField = dataReader.GetInt32(0);
+                                    instance.<Email>k__BackingField = dataReader.GetString(1);
+                                    instance.<Name>k__BackingField = dataReader.GetString(2);
+                                    instance.<PasswordHash>k__BackingField = dataReader.GetString(3);
+                                    (instance is IInjectableService) ? ((IInjectableService)instance).Injected(
+                                        context: materializationContext1.Context, 
+                                        entity: instance, 
+                                        queryTrackingBehavior: TrackAll, 
+                                        structuralType: [LIFTABLE Constant: EntityType: User | Resolver: namelessParameter{2} => namelessParameter{2}.Dependencies.Model.FindEntityType("TaskHabitTracker.Api.Models.User")]) : default(void);
+                                    return instance;
+                                }}
+                        default: 
+                            default(User)
+                    }
+                    ;
+                    entry1 = entityType1 == default(IEntityType) ? default(InternalEntityEntry) : queryContext.StartTracking(
+                        entityType: entityType1, 
+                        entity: instance1, 
+                        snapshot: shadowSnapshot1);
+                    return instance1;
+                } : default(void);
+                return instance1;
+            };
+            return entity;
+        }, 
+        contextType: TaskHabitTracker.Api.Data.AppDbContext, 
+        standAloneStateManager: False, 
+        detailedErrorsEnabled: False, 
+        threadSafetyChecksEnabled: True), 
+    cancellationToken: queryContext.CancellationToken)'
+2026-02-25 09:30:25.673 +05:30 [DBG] Creating DbConnection.
+2026-02-25 09:30:25.673 +05:30 [DBG] Created DbConnection. (0ms).
+2026-02-25 09:30:25.673 +05:30 [DBG] Opening connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:25.674 +05:30 [DBG] Opened connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:25.674 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-25 09:30:25.674 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:30:25.674 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:30:25.674 +05:30 [DBG] Executing DbCommand [Parameters=[@email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Name], [u].[PasswordHash]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @email
+2026-02-25 09:30:25.701 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[@email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Name], [u].[PasswordHash]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @email
+2026-02-25 09:30:25.709 +05:30 [DBG] Context 'AppDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:30:25.711 +05:30 [DBG] Closing data reader to 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:25.711 +05:30 [DBG] A data reader for 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' is being disposed after spending 9ms reading results.
+2026-02-25 09:30:25.711 +05:30 [DBG] Closing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:25.711 +05:30 [DBG] Closed connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' (0ms).
+2026-02-25 09:30:25.711 +05:30 [WRN] Login failed. Invalid password for Email email@email.com
+2026-02-25 09:30:25.712 +05:30 [WRN] Unauthorized login attempt for Email email@email.com
+2026-02-25 09:30:25.713 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-02-25 09:30:25.713 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-25 09:30:25.714 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2026-02-25 09:30:25.714 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2026-02-25 09:30:25.714 +05:30 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-02-25 09:30:25.750 +05:30 [INF] Executed action TaskHabitTracker.Api.Controllers.AuthController.Login (TaskHabitTracker.Api) in 360.7359ms
+2026-02-25 09:30:25.750 +05:30 [INF] Executed endpoint 'TaskHabitTracker.Api.Controllers.AuthController.Login (TaskHabitTracker.Api)'
+2026-02-25 09:30:25.750 +05:30 [DBG] Connection id "0HNJK493S4UGA" completed keep alive response.
+2026-02-25 09:30:25.750 +05:30 [DBG] 'AppDbContext' disposed.
+2026-02-25 09:30:25.750 +05:30 [DBG] Disposing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:25.750 +05:30 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-02-25 09:30:25.750 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5291/api/Auth/login - 401 null application/problem+json; charset=utf-8 401.6418ms
+2026-02-25 09:30:33.645 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5291/api/Auth/login - application/json 55
+2026-02-25 09:30:33.646 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Auth/login'
+2026-02-25 09:30:33.646 +05:30 [DBG] Endpoint 'TaskHabitTracker.Api.Controllers.AuthController.Login (TaskHabitTracker.Api)' with route pattern 'api/Auth/login' is valid for the request path '/api/Auth/login'
+2026-02-25 09:30:33.646 +05:30 [DBG] Request matched endpoint 'TaskHabitTracker.Api.Controllers.AuthController.Login (TaskHabitTracker.Api)'
+2026-02-25 09:30:33.646 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-25 09:30:33.646 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-02-25 09:30:33.646 +05:30 [INF] Executing endpoint 'TaskHabitTracker.Api.Controllers.AuthController.Login (TaskHabitTracker.Api)'
+2026-02-25 09:30:33.646 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto) on controller TaskHabitTracker.Api.Controllers.AuthController (TaskHabitTracker.Api).
+2026-02-25 09:30:33.646 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-25 09:30:33.646 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-25 09:30:33.646 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-25 09:30:33.646 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-25 09:30:33.646 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-25 09:30:33.646 +05:30 [DBG] Executing controller factory for controller TaskHabitTracker.Api.Controllers.AuthController (TaskHabitTracker.Api)
+2026-02-25 09:30:33.659 +05:30 [DBG] Executed controller factory for controller TaskHabitTracker.Api.Controllers.AuthController (TaskHabitTracker.Api)
+2026-02-25 09:30:33.659 +05:30 [DBG] Attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto' ...
+2026-02-25 09:30:33.659 +05:30 [DBG] Attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto' using the name '' in request data ...
+2026-02-25 09:30:33.659 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-02-25 09:30:33.659 +05:30 [DBG] Connection id "0HNJK493S4UGA", Request id "0HNJK493S4UGA:00000005": started reading request body.
+2026-02-25 09:30:33.659 +05:30 [DBG] Connection id "0HNJK493S4UGA", Request id "0HNJK493S4UGA:00000005": done reading request body.
+2026-02-25 09:30:33.659 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto'
+2026-02-25 09:30:33.659 +05:30 [DBG] Done attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto'.
+2026-02-25 09:30:33.659 +05:30 [DBG] Done attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto'.
+2026-02-25 09:30:33.659 +05:30 [DBG] Attempting to validate the bound parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto' ...
+2026-02-25 09:30:33.660 +05:30 [DBG] Done attempting to validate the bound parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Auth.LoginRequestDto'.
+2026-02-25 09:30:33.660 +05:30 [INF] Login endpoint called for Email email@email.com
+2026-02-25 09:30:33.660 +05:30 [INF] Login attempt for Email email@email.com
+2026-02-25 09:30:33.692 +05:30 [DBG] Entity Framework Core 10.0.3 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:10.0.3' with options: EngineType=SqlServer 
+2026-02-25 09:30:33.719 +05:30 [DBG] Creating DbConnection.
+2026-02-25 09:30:33.719 +05:30 [DBG] Created DbConnection. (0ms).
+2026-02-25 09:30:33.719 +05:30 [DBG] Opening connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:33.719 +05:30 [DBG] Opened connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:33.719 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-25 09:30:33.719 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:30:33.719 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:30:33.719 +05:30 [DBG] Executing DbCommand [Parameters=[@email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Name], [u].[PasswordHash]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @email
+2026-02-25 09:30:33.722 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Name], [u].[PasswordHash]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @email
+2026-02-25 09:30:33.722 +05:30 [DBG] Context 'AppDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:30:33.722 +05:30 [DBG] Closing data reader to 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:33.722 +05:30 [DBG] A data reader for 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' is being disposed after spending 0ms reading results.
+2026-02-25 09:30:33.722 +05:30 [DBG] Closing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:33.722 +05:30 [DBG] Closed connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' (0ms).
+2026-02-25 09:30:33.722 +05:30 [INF] Login successful. UserId 4
+2026-02-25 09:30:33.723 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-02-25 09:30:33.723 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-25 09:30:33.723 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-25 09:30:33.723 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-25 09:30:33.723 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-25 09:30:33.723 +05:30 [INF] Executing OkObjectResult, writing value of type 'TaskHabitTracker.Api.DTOs.Auth.AuthResponseDto'.
+2026-02-25 09:30:33.724 +05:30 [INF] Executed action TaskHabitTracker.Api.Controllers.AuthController.Login (TaskHabitTracker.Api) in 77.2218ms
+2026-02-25 09:30:33.724 +05:30 [INF] Executed endpoint 'TaskHabitTracker.Api.Controllers.AuthController.Login (TaskHabitTracker.Api)'
+2026-02-25 09:30:33.724 +05:30 [DBG] Connection id "0HNJK493S4UGA" completed keep alive response.
+2026-02-25 09:30:33.724 +05:30 [DBG] 'AppDbContext' disposed.
+2026-02-25 09:30:33.724 +05:30 [DBG] Disposing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:30:33.724 +05:30 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-02-25 09:30:33.724 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5291/api/Auth/login - 200 null application/json; charset=utf-8 78.6175ms
+2026-02-25 09:31:25.768 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5291/api/Habit - null null
+2026-02-25 09:31:25.768 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Habit'
+2026-02-25 09:31:25.768 +05:30 [DBG] Endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api)' with route pattern 'api/Habit' is valid for the request path '/api/Habit'
+2026-02-25 09:31:25.768 +05:30 [DBG] Request matched endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api)'
+2026-02-25 09:31:25.769 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-25 09:31:25.855 +05:30 [DBG] Successfully validated the token.
+2026-02-25 09:31:25.856 +05:30 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-02-25 09:31:25.865 +05:30 [DBG] Authorization was successful.
+2026-02-25 09:31:25.865 +05:30 [INF] Executing endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api)'
+2026-02-25 09:31:25.876 +05:30 [INF] Route matched with {action = "Get", controller = "Habit"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get() on controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api).
+2026-02-25 09:31:25.876 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-25 09:31:25.876 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-25 09:31:25.876 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-25 09:31:25.876 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-25 09:31:25.876 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-25 09:31:25.876 +05:30 [DBG] Executing controller factory for controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api)
+2026-02-25 09:31:25.877 +05:30 [DBG] Executed controller factory for controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api)
+2026-02-25 09:31:25.880 +05:30 [INF] Get habits endpoint called by UserId 4
+2026-02-25 09:31:25.883 +05:30 [INF] Fetching habits for UserId 4
+2026-02-25 09:31:25.884 +05:30 [DBG] Entity Framework Core 10.0.3 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:10.0.3' with options: EngineType=SqlServer 
+2026-02-25 09:31:25.892 +05:30 [DBG] Compiling query expression: 
+'DbSet<Habit>()
+    .Where(h => h.UserId == @userId)'
+2026-02-25 09:31:25.901 +05:30 [DBG] Generated query execution expression: 
+'queryContext => SingleQueryingEnumerable.Create<Habit>(
+    relationalQueryContext: (RelationalQueryContext)queryContext, 
+    relationalCommandResolver: parameters => [LIFTABLE Constant: RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IPropertyBase, int> { [Property: Habit.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Habit.CurrentStreak (int) Required, 1], [Property: Habit.LastCompletedAt (DateTime?), 2], [Property: Habit.Name (string) Required, 3], [Property: Habit.UserId (int) Required FK Index, 4] }
+        SELECT h.Id, h.CurrentStreak, h.LastCompletedAt, h.Name, h.UserId
+        FROM Habits AS h
+        WHERE h.UserId == @userId) | Resolver: c => new RelationalCommandCache(
+        c.Dependencies.MemoryCache, 
+        c.RelationalDependencies.QuerySqlGeneratorFactory, 
+        c.RelationalDependencies.RelationalParameterBasedSqlProcessorFactory, 
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IPropertyBase, int> { [Property: Habit.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Habit.CurrentStreak (int) Required, 1], [Property: Habit.LastCompletedAt (DateTime?), 2], [Property: Habit.Name (string) Required, 3], [Property: Habit.UserId (int) Required FK Index, 4] }
+        SELECT h.Id, h.CurrentStreak, h.LastCompletedAt, h.Name, h.UserId
+        FROM Habits AS h
+        WHERE h.UserId == @userId, 
+        False, 
+        MultipleParameters
+    )].GetRelationalCommandTemplate(parameters), 
+    readerColumns: null, 
+    shaper: (queryContext, dataReader, resultContext, resultCoordinator) => 
+    {
+        Habit entity;
+        entity = 
+        {
+            MaterializationContext materializationContext1;
+            IEntityType entityType1;
+            Habit instance1;
+            InternalEntityEntry entry1;
+            bool hasNullKey1;
+            materializationContext1 = new MaterializationContext(
+                [LIFTABLE Constant: ValueBuffer | Resolver: _ => (object)ValueBuffer.Empty], 
+                queryContext.Context
+            );
+            instance1 = default(Habit);
+            entry1 = queryContext.TryGetEntry(
+                key: [LIFTABLE Constant: Key: Habit.Id PK | Resolver: c => c.Dependencies.Model.FindEntityType("TaskHabitTracker.Api.Models.Habit").FindPrimaryKey()], 
+                keyValues: new object[]{ (object)dataReader.GetInt32(0) }, 
+                throwOnNullKey: True, 
+                hasNullKey: hasNullKey1);
+            !(hasNullKey1) ? entry1 != default(InternalEntityEntry) ? 
+            {
+                entityType1 = entry1.EntityType;
+                return instance1 = (Habit)entry1.Entity;
+            } : 
+            {
+                ISnapshot shadowSnapshot1;
+                shadowSnapshot1 = [LIFTABLE Constant: Snapshot | Resolver: _ => Snapshot.Empty];
+                entityType1 = [LIFTABLE Constant: EntityType: Habit | Resolver: namelessParameter{0} => namelessParameter{0}.Dependencies.Model.FindEntityType("TaskHabitTracker.Api.Models.Habit")];
+                instance1 = switch (entityType1)
+                {
+                    case [LIFTABLE Constant: EntityType: Habit | Resolver: namelessParameter{1} => namelessParameter{1}.Dependencies.Model.FindEntityType("TaskHabitTracker.Api.Models.Habit")]: 
+                        {
+                            return 
+                            {
+                                Habit instance;
+                                instance = new Habit();
+                                instance.<Id>k__BackingField = dataReader.GetInt32(0);
+                                instance.<CurrentStreak>k__BackingField = dataReader.GetInt32(1);
+                                instance.<LastCompletedAt>k__BackingField = dataReader.IsDBNull(2) ? default(DateTime?) : (DateTime?)dataReader.GetDateTime(2);
+                                instance.<Name>k__BackingField = dataReader.GetString(3);
+                                instance.<UserId>k__BackingField = dataReader.GetInt32(4);
+                                (instance is IInjectableService) ? ((IInjectableService)instance).Injected(
+                                    context: materializationContext1.Context, 
+                                    entity: instance, 
+                                    queryTrackingBehavior: TrackAll, 
+                                    structuralType: [LIFTABLE Constant: EntityType: Habit | Resolver: namelessParameter{2} => namelessParameter{2}.Dependencies.Model.FindEntityType("TaskHabitTracker.Api.Models.Habit")]) : default(void);
+                                return instance;
+                            }}
+                    default: 
+                        default(Habit)
+                }
+                ;
+                entry1 = entityType1 == default(IEntityType) ? default(InternalEntityEntry) : queryContext.StartTracking(
+                    entityType: entityType1, 
+                    entity: instance1, 
+                    snapshot: shadowSnapshot1);
+                return instance1;
+            } : default(void);
+            return instance1;
+        };
+        return entity;
+    }, 
+    contextType: TaskHabitTracker.Api.Data.AppDbContext, 
+    standAloneStateManager: False, 
+    detailedErrorsEnabled: False, 
+    threadSafetyChecksEnabled: True)'
+2026-02-25 09:31:25.905 +05:30 [DBG] Creating DbConnection.
+2026-02-25 09:31:25.905 +05:30 [DBG] Created DbConnection. (0ms).
+2026-02-25 09:31:25.905 +05:30 [DBG] Opening connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:25.905 +05:30 [DBG] Opened connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:25.905 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-25 09:31:25.905 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:31:25.905 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:31:25.907 +05:30 [DBG] Executing DbCommand [Parameters=[@userId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [h].[Id], [h].[CurrentStreak], [h].[LastCompletedAt], [h].[Name], [h].[UserId]
+FROM [Habits] AS [h]
+WHERE [h].[UserId] = @userId
+2026-02-25 09:31:25.945 +05:30 [INF] Executed DbCommand (39ms) [Parameters=[@userId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [h].[Id], [h].[CurrentStreak], [h].[LastCompletedAt], [h].[Name], [h].[UserId]
+FROM [Habits] AS [h]
+WHERE [h].[UserId] = @userId
+2026-02-25 09:31:25.947 +05:30 [DBG] Closing data reader to 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:25.947 +05:30 [DBG] A data reader for 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' is being disposed after spending 1ms reading results.
+2026-02-25 09:31:25.947 +05:30 [DBG] Closing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:25.948 +05:30 [DBG] Closed connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' (0ms).
+2026-02-25 09:31:25.950 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-02-25 09:31:25.950 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-25 09:31:25.950 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-25 09:31:25.950 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-25 09:31:25.950 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-25 09:31:25.950 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskHabitTracker.Api.DTOs.Habits.HabitResponseDto, TaskHabitTracker.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 09:31:25.958 +05:30 [INF] Executed action TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api) in 81.86ms
+2026-02-25 09:31:25.958 +05:30 [INF] Executed endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api)'
+2026-02-25 09:31:25.958 +05:30 [DBG] Connection id "0HNJK493S4UGA" completed keep alive response.
+2026-02-25 09:31:25.959 +05:30 [DBG] 'AppDbContext' disposed.
+2026-02-25 09:31:25.959 +05:30 [DBG] Disposing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:25.959 +05:30 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-02-25 09:31:25.959 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5291/api/Habit - 200 null application/json; charset=utf-8 190.583ms
+2026-02-25 09:31:36.756 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5291/api/Habit - application/json 23
+2026-02-25 09:31:36.757 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Habit'
+2026-02-25 09:31:36.757 +05:30 [DBG] Endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Create (TaskHabitTracker.Api)' with route pattern 'api/Habit' is valid for the request path '/api/Habit'
+2026-02-25 09:31:36.762 +05:30 [DBG] Request matched endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Create (TaskHabitTracker.Api)'
+2026-02-25 09:31:36.762 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-25 09:31:36.763 +05:30 [DBG] Successfully validated the token.
+2026-02-25 09:31:36.763 +05:30 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-02-25 09:31:36.769 +05:30 [DBG] Authorization was successful.
+2026-02-25 09:31:36.770 +05:30 [INF] Executing endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Create (TaskHabitTracker.Api)'
+2026-02-25 09:31:36.784 +05:30 [INF] Route matched with {action = "Create", controller = "Habit"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(TaskHabitTracker.Api.DTOs.Habits.CreateHabitDto) on controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api).
+2026-02-25 09:31:36.784 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-25 09:31:36.785 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-25 09:31:36.785 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-25 09:31:36.785 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-25 09:31:36.785 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-25 09:31:36.785 +05:30 [DBG] Executing controller factory for controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api)
+2026-02-25 09:31:36.785 +05:30 [DBG] Executed controller factory for controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api)
+2026-02-25 09:31:36.785 +05:30 [DBG] Attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Habits.CreateHabitDto' ...
+2026-02-25 09:31:36.786 +05:30 [DBG] Attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Habits.CreateHabitDto' using the name '' in request data ...
+2026-02-25 09:31:36.786 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-02-25 09:31:36.788 +05:30 [DBG] Connection id "0HNJK493S4UGA", Request id "0HNJK493S4UGA:00000007": started reading request body.
+2026-02-25 09:31:36.788 +05:30 [DBG] Connection id "0HNJK493S4UGA", Request id "0HNJK493S4UGA:00000007": done reading request body.
+2026-02-25 09:31:36.789 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'TaskHabitTracker.Api.DTOs.Habits.CreateHabitDto'
+2026-02-25 09:31:36.790 +05:30 [DBG] Done attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Habits.CreateHabitDto'.
+2026-02-25 09:31:36.790 +05:30 [DBG] Done attempting to bind parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Habits.CreateHabitDto'.
+2026-02-25 09:31:36.790 +05:30 [DBG] Attempting to validate the bound parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Habits.CreateHabitDto' ...
+2026-02-25 09:31:36.791 +05:30 [DBG] Done attempting to validate the bound parameter 'req' of type 'TaskHabitTracker.Api.DTOs.Habits.CreateHabitDto'.
+2026-02-25 09:31:36.793 +05:30 [INF] Create habit endpoint called by UserId 4
+2026-02-25 09:31:36.795 +05:30 [INF] Creating habit for UserId 4
+2026-02-25 09:31:36.796 +05:30 [DBG] Entity Framework Core 10.0.3 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:10.0.3' with options: EngineType=SqlServer 
+2026-02-25 09:31:36.802 +05:30 [DBG] 'AppDbContext' generated a temporary value for the property 'Habit.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:31:36.829 +05:30 [DBG] Context 'AppDbContext' started tracking 'Habit' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:31:36.829 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-02-25 09:31:36.829 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-02-25 09:31:36.836 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-02-25 09:31:36.840 +05:30 [DBG] Creating DbConnection.
+2026-02-25 09:31:36.840 +05:30 [DBG] Created DbConnection. (0ms).
+2026-02-25 09:31:36.840 +05:30 [DBG] Opening connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:36.840 +05:30 [DBG] Opened connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:36.841 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-25 09:31:36.841 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:31:36.841 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:31:36.842 +05:30 [DBG] Executing DbCommand [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Habits] ([CurrentStreak], [LastCompletedAt], [Name], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3);
+2026-02-25 09:31:36.866 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Habits] ([CurrentStreak], [LastCompletedAt], [Name], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3);
+2026-02-25 09:31:36.869 +05:30 [DBG] The foreign key property 'Habit.Id' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-02-25 09:31:36.870 +05:30 [DBG] Closing data reader to 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:36.871 +05:30 [DBG] A data reader for 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' is being disposed after spending 4ms reading results.
+2026-02-25 09:31:36.871 +05:30 [DBG] Closing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:36.871 +05:30 [DBG] Closed connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' (0ms).
+2026-02-25 09:31:36.872 +05:30 [DBG] An entity of type 'Habit' tracked by 'AppDbContext' changed state from '"Added"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:31:36.872 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-02-25 09:31:36.872 +05:30 [INF] Habit created successfully. HabitId 5, UserId 4
+2026-02-25 09:31:36.873 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-02-25 09:31:36.873 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-25 09:31:36.873 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-25 09:31:36.873 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-25 09:31:36.874 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-25 09:31:36.874 +05:30 [INF] Executing CreatedResult, writing value of type 'TaskHabitTracker.Api.DTOs.Habits.HabitResponseDto'.
+2026-02-25 09:31:36.876 +05:30 [INF] Executed action TaskHabitTracker.Api.Controllers.HabitController.Create (TaskHabitTracker.Api) in 91.0918ms
+2026-02-25 09:31:36.876 +05:30 [INF] Executed endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Create (TaskHabitTracker.Api)'
+2026-02-25 09:31:36.876 +05:30 [DBG] Connection id "0HNJK493S4UGA" completed keep alive response.
+2026-02-25 09:31:36.876 +05:30 [DBG] 'AppDbContext' disposed.
+2026-02-25 09:31:36.876 +05:30 [DBG] Disposing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:36.876 +05:30 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-02-25 09:31:36.876 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5291/api/Habit - 201 null application/json; charset=utf-8 119.848ms
+2026-02-25 09:31:42.397 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5291/api/Habit - null null
+2026-02-25 09:31:42.397 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Habit'
+2026-02-25 09:31:42.397 +05:30 [DBG] Endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api)' with route pattern 'api/Habit' is valid for the request path '/api/Habit'
+2026-02-25 09:31:42.397 +05:30 [DBG] Request matched endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api)'
+2026-02-25 09:31:42.398 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-25 09:31:42.398 +05:30 [DBG] Successfully validated the token.
+2026-02-25 09:31:42.398 +05:30 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-02-25 09:31:42.421 +05:30 [DBG] Authorization was successful.
+2026-02-25 09:31:42.421 +05:30 [INF] Executing endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api)'
+2026-02-25 09:31:42.421 +05:30 [INF] Route matched with {action = "Get", controller = "Habit"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get() on controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api).
+2026-02-25 09:31:42.421 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-25 09:31:42.422 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-25 09:31:42.422 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-25 09:31:42.422 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-25 09:31:42.422 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-25 09:31:42.422 +05:30 [DBG] Executing controller factory for controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api)
+2026-02-25 09:31:42.423 +05:30 [DBG] Executed controller factory for controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api)
+2026-02-25 09:31:42.424 +05:30 [INF] Get habits endpoint called by UserId 4
+2026-02-25 09:31:42.424 +05:30 [INF] Fetching habits for UserId 4
+2026-02-25 09:31:42.425 +05:30 [DBG] Entity Framework Core 10.0.3 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:10.0.3' with options: EngineType=SqlServer 
+2026-02-25 09:31:42.426 +05:30 [DBG] Creating DbConnection.
+2026-02-25 09:31:42.426 +05:30 [DBG] Created DbConnection. (0ms).
+2026-02-25 09:31:42.426 +05:30 [DBG] Opening connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:42.426 +05:30 [DBG] Opened connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:42.426 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-25 09:31:42.426 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:31:42.426 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:31:42.426 +05:30 [DBG] Executing DbCommand [Parameters=[@userId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [h].[Id], [h].[CurrentStreak], [h].[LastCompletedAt], [h].[Name], [h].[UserId]
+FROM [Habits] AS [h]
+WHERE [h].[UserId] = @userId
+2026-02-25 09:31:42.430 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@userId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [h].[Id], [h].[CurrentStreak], [h].[LastCompletedAt], [h].[Name], [h].[UserId]
+FROM [Habits] AS [h]
+WHERE [h].[UserId] = @userId
+2026-02-25 09:31:42.432 +05:30 [DBG] Context 'AppDbContext' started tracking 'Habit' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:31:42.432 +05:30 [DBG] Closing data reader to 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:42.432 +05:30 [DBG] A data reader for 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' is being disposed after spending 1ms reading results.
+2026-02-25 09:31:42.432 +05:30 [DBG] Closing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:42.432 +05:30 [DBG] Closed connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' (0ms).
+2026-02-25 09:31:42.433 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-02-25 09:31:42.433 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-25 09:31:42.433 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-25 09:31:42.433 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-25 09:31:42.433 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-25 09:31:42.433 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskHabitTracker.Api.DTOs.Habits.HabitResponseDto, TaskHabitTracker.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 09:31:42.434 +05:30 [INF] Executed action TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api) in 11.8826ms
+2026-02-25 09:31:42.434 +05:30 [INF] Executed endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api)'
+2026-02-25 09:31:42.434 +05:30 [DBG] Connection id "0HNJK493S4UGA" completed keep alive response.
+2026-02-25 09:31:42.434 +05:30 [DBG] 'AppDbContext' disposed.
+2026-02-25 09:31:42.434 +05:30 [DBG] Disposing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:42.434 +05:30 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-02-25 09:31:42.434 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5291/api/Habit - 200 null application/json; charset=utf-8 36.9781ms
+2026-02-25 09:31:52.705 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5291/api/Habit/5/log - null 0
+2026-02-25 09:31:52.705 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Habit/5/log'
+2026-02-25 09:31:52.705 +05:30 [DBG] Endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Log (TaskHabitTracker.Api)' with route pattern 'api/Habit/{id}/log' is valid for the request path '/api/Habit/5/log'
+2026-02-25 09:31:52.705 +05:30 [DBG] Request matched endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Log (TaskHabitTracker.Api)'
+2026-02-25 09:31:52.705 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-25 09:31:52.707 +05:30 [DBG] Successfully validated the token.
+2026-02-25 09:31:52.708 +05:30 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-02-25 09:31:52.708 +05:30 [DBG] Authorization was successful.
+2026-02-25 09:31:52.708 +05:30 [INF] Executing endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Log (TaskHabitTracker.Api)'
+2026-02-25 09:31:52.724 +05:30 [INF] Route matched with {action = "Log", controller = "Habit"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Log(Int32) on controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api).
+2026-02-25 09:31:52.724 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-25 09:31:52.725 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-25 09:31:52.725 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-25 09:31:52.725 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-25 09:31:52.725 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-25 09:31:52.725 +05:30 [DBG] Executing controller factory for controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api)
+2026-02-25 09:31:52.725 +05:30 [DBG] Executed controller factory for controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api)
+2026-02-25 09:31:52.725 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2026-02-25 09:31:52.725 +05:30 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2026-02-25 09:31:52.728 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-25 09:31:52.728 +05:30 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-02-25 09:31:52.728 +05:30 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2026-02-25 09:31:52.728 +05:30 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2026-02-25 09:31:52.729 +05:30 [INF] Log habit endpoint called. UserId 4, HabitId 5
+2026-02-25 09:31:52.734 +05:30 [DBG] Entity Framework Core 10.0.3 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:10.0.3' with options: EngineType=SqlServer 
+2026-02-25 09:31:52.736 +05:30 [DBG] Compiling query expression: 
+'DbSet<Habit>()
+    .FirstOrDefault(h => h.Id == @habitId && h.UserId == @userId)'
+2026-02-25 09:31:52.745 +05:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<Habit>(
+    asyncEnumerable: SingleQueryingEnumerable.Create<Habit>(
+        relationalQueryContext: (RelationalQueryContext)queryContext, 
+        relationalCommandResolver: parameters => [LIFTABLE Constant: RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IPropertyBase, int> { [Property: Habit.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Habit.CurrentStreak (int) Required, 1], [Property: Habit.LastCompletedAt (DateTime?), 2], [Property: Habit.Name (string) Required, 3], [Property: Habit.UserId (int) Required FK Index, 4] }
+            SELECT TOP(1) h.Id, h.CurrentStreak, h.LastCompletedAt, h.Name, h.UserId
+            FROM Habits AS h
+            WHERE (h.Id == @habitId) && (h.UserId == @userId)) | Resolver: c => new RelationalCommandCache(
+            c.Dependencies.MemoryCache, 
+            c.RelationalDependencies.QuerySqlGeneratorFactory, 
+            c.RelationalDependencies.RelationalParameterBasedSqlProcessorFactory, 
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IPropertyBase, int> { [Property: Habit.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Habit.CurrentStreak (int) Required, 1], [Property: Habit.LastCompletedAt (DateTime?), 2], [Property: Habit.Name (string) Required, 3], [Property: Habit.UserId (int) Required FK Index, 4] }
+            SELECT TOP(1) h.Id, h.CurrentStreak, h.LastCompletedAt, h.Name, h.UserId
+            FROM Habits AS h
+            WHERE (h.Id == @habitId) && (h.UserId == @userId), 
+            False, 
+            MultipleParameters
+        )].GetRelationalCommandTemplate(parameters), 
+        readerColumns: null, 
+        shaper: (queryContext, dataReader, resultContext, resultCoordinator) => 
+        {
+            Habit entity;
+            entity = 
+            {
+                MaterializationContext materializationContext1;
+                IEntityType entityType1;
+                Habit instance1;
+                InternalEntityEntry entry1;
+                bool hasNullKey1;
+                materializationContext1 = new MaterializationContext(
+                    [LIFTABLE Constant: ValueBuffer | Resolver: _ => (object)ValueBuffer.Empty], 
+                    queryContext.Context
+                );
+                instance1 = default(Habit);
+                entry1 = queryContext.TryGetEntry(
+                    key: [LIFTABLE Constant: Key: Habit.Id PK | Resolver: c => c.Dependencies.Model.FindEntityType("TaskHabitTracker.Api.Models.Habit").FindPrimaryKey()], 
+                    keyValues: new object[]{ (object)dataReader.GetInt32(0) }, 
+                    throwOnNullKey: True, 
+                    hasNullKey: hasNullKey1);
+                !(hasNullKey1) ? entry1 != default(InternalEntityEntry) ? 
+                {
+                    entityType1 = entry1.EntityType;
+                    return instance1 = (Habit)entry1.Entity;
+                } : 
+                {
+                    ISnapshot shadowSnapshot1;
+                    shadowSnapshot1 = [LIFTABLE Constant: Snapshot | Resolver: _ => Snapshot.Empty];
+                    entityType1 = [LIFTABLE Constant: EntityType: Habit | Resolver: namelessParameter{0} => namelessParameter{0}.Dependencies.Model.FindEntityType("TaskHabitTracker.Api.Models.Habit")];
+                    instance1 = switch (entityType1)
+                    {
+                        case [LIFTABLE Constant: EntityType: Habit | Resolver: namelessParameter{1} => namelessParameter{1}.Dependencies.Model.FindEntityType("TaskHabitTracker.Api.Models.Habit")]: 
+                            {
+                                return 
+                                {
+                                    Habit instance;
+                                    instance = new Habit();
+                                    instance.<Id>k__BackingField = dataReader.GetInt32(0);
+                                    instance.<CurrentStreak>k__BackingField = dataReader.GetInt32(1);
+                                    instance.<LastCompletedAt>k__BackingField = dataReader.IsDBNull(2) ? default(DateTime?) : (DateTime?)dataReader.GetDateTime(2);
+                                    instance.<Name>k__BackingField = dataReader.GetString(3);
+                                    instance.<UserId>k__BackingField = dataReader.GetInt32(4);
+                                    (instance is IInjectableService) ? ((IInjectableService)instance).Injected(
+                                        context: materializationContext1.Context, 
+                                        entity: instance, 
+                                        queryTrackingBehavior: TrackAll, 
+                                        structuralType: [LIFTABLE Constant: EntityType: Habit | Resolver: namelessParameter{2} => namelessParameter{2}.Dependencies.Model.FindEntityType("TaskHabitTracker.Api.Models.Habit")]) : default(void);
+                                    return instance;
+                                }}
+                        default: 
+                            default(Habit)
+                    }
+                    ;
+                    entry1 = entityType1 == default(IEntityType) ? default(InternalEntityEntry) : queryContext.StartTracking(
+                        entityType: entityType1, 
+                        entity: instance1, 
+                        snapshot: shadowSnapshot1);
+                    return instance1;
+                } : default(void);
+                return instance1;
+            };
+            return entity;
+        }, 
+        contextType: TaskHabitTracker.Api.Data.AppDbContext, 
+        standAloneStateManager: False, 
+        detailedErrorsEnabled: False, 
+        threadSafetyChecksEnabled: True), 
+    cancellationToken: queryContext.CancellationToken)'
+2026-02-25 09:31:52.750 +05:30 [DBG] Creating DbConnection.
+2026-02-25 09:31:52.750 +05:30 [DBG] Created DbConnection. (0ms).
+2026-02-25 09:31:52.750 +05:30 [DBG] Opening connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:52.750 +05:30 [DBG] Opened connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:52.750 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-25 09:31:52.750 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:31:52.750 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:31:52.751 +05:30 [DBG] Executing DbCommand [Parameters=[@habitId='?' (DbType = Int32), @userId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [h].[Id], [h].[CurrentStreak], [h].[LastCompletedAt], [h].[Name], [h].[UserId]
+FROM [Habits] AS [h]
+WHERE [h].[Id] = @habitId AND [h].[UserId] = @userId
+2026-02-25 09:31:52.766 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@habitId='?' (DbType = Int32), @userId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [h].[Id], [h].[CurrentStreak], [h].[LastCompletedAt], [h].[Name], [h].[UserId]
+FROM [Habits] AS [h]
+WHERE [h].[Id] = @habitId AND [h].[UserId] = @userId
+2026-02-25 09:31:52.766 +05:30 [DBG] Context 'AppDbContext' started tracking 'Habit' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:31:52.766 +05:30 [DBG] Closing data reader to 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:52.766 +05:30 [DBG] A data reader for 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' is being disposed after spending 0ms reading results.
+2026-02-25 09:31:52.766 +05:30 [DBG] Closing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:52.766 +05:30 [DBG] Closed connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' (0ms).
+2026-02-25 09:31:52.770 +05:30 [DBG] 'AppDbContext' generated a temporary value for the property 'HabitLog.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:31:52.790 +05:30 [DBG] The navigation 'HabitLog.Habit' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:31:52.806 +05:30 [DBG] Context 'AppDbContext' started tracking 'HabitLog' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:31:52.806 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-02-25 09:31:52.806 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-02-25 09:31:52.815 +05:30 [DBG] The unchanged property 'Habit.CurrentStreak' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-02-25 09:31:52.816 +05:30 [DBG] An entity of type 'Habit' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:31:52.816 +05:30 [DBG] The unchanged property 'Habit.LastCompletedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-02-25 09:31:52.816 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-02-25 09:31:52.825 +05:30 [DBG] Executing 2 update commands as a batch.
+2026-02-25 09:31:52.828 +05:30 [DBG] Opening connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:52.828 +05:30 [DBG] Opened connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:52.832 +05:30 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2026-02-25 09:31:52.843 +05:30 [DBG] Began transaction with isolation level 'ReadCommitted'.
+2026-02-25 09:31:52.844 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-25 09:31:52.844 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:31:52.845 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (1ms).
+2026-02-25 09:31:52.845 +05:30 [DBG] Executing DbCommand [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (DbType = Int32), @p4='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [HabitLogs] ([Date], [HabitId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1);
+UPDATE [Habits] SET [CurrentStreak] = @p2, [LastCompletedAt] = @p3
+OUTPUT 1
+WHERE [Id] = @p4;
+2026-02-25 09:31:52.869 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (DbType = Int32), @p4='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [HabitLogs] ([Date], [HabitId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1);
+UPDATE [Habits] SET [CurrentStreak] = @p2, [LastCompletedAt] = @p3
+OUTPUT 1
+WHERE [Id] = @p4;
+2026-02-25 09:31:52.871 +05:30 [DBG] The foreign key property 'HabitLog.Id' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-02-25 09:31:52.874 +05:30 [DBG] Closing data reader to 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:52.874 +05:30 [DBG] A data reader for 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' is being disposed after spending 5ms reading results.
+2026-02-25 09:31:52.877 +05:30 [DBG] Committing transaction.
+2026-02-25 09:31:52.885 +05:30 [DBG] Committed transaction.
+2026-02-25 09:31:52.888 +05:30 [DBG] Closing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:52.888 +05:30 [DBG] Closed connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' (0ms).
+2026-02-25 09:31:52.891 +05:30 [DBG] Disposing transaction.
+2026-02-25 09:31:52.892 +05:30 [DBG] An entity of type 'HabitLog' tracked by 'AppDbContext' changed state from '"Added"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:31:52.894 +05:30 [DBG] An entity of type 'Habit' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:31:52.894 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 2 entities written to the database.
+2026-02-25 09:31:52.894 +05:30 [INF] Habit logged successfully. UserId 4, HabitId 5, CurrentStreak 1
+2026-02-25 09:31:52.894 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-02-25 09:31:52.895 +05:30 [INF] Executed action TaskHabitTracker.Api.Controllers.HabitController.Log (TaskHabitTracker.Api) in 169.887ms
+2026-02-25 09:31:52.895 +05:30 [INF] Executed endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Log (TaskHabitTracker.Api)'
+2026-02-25 09:31:52.895 +05:30 [DBG] Connection id "0HNJK493S4UGA" completed keep alive response.
+2026-02-25 09:31:52.895 +05:30 [DBG] 'AppDbContext' disposed.
+2026-02-25 09:31:52.895 +05:30 [DBG] Disposing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:31:52.895 +05:30 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-02-25 09:31:52.895 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5291/api/Habit/5/log - 204 null null 190.3202ms
+2026-02-25 09:32:01.592 +05:30 [DBG] Connection id "0HNJK493S4UGB" accepted.
+2026-02-25 09:32:01.592 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5291/api/Habit/5/log - null null
+2026-02-25 09:32:01.593 +05:30 [DBG] Connection id "0HNJK493S4UGB" started.
+2026-02-25 09:32:01.593 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Habit/5/log'
+2026-02-25 09:32:01.593 +05:30 [DBG] Request matched endpoint '405 HTTP Method Not Supported'
+2026-02-25 09:32:01.593 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-25 09:32:01.593 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-02-25 09:32:01.593 +05:30 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-02-25 09:32:01.594 +05:30 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-02-25 09:32:01.594 +05:30 [DBG] Connection id "0HNJK493S4UGA" completed keep alive response.
+2026-02-25 09:32:01.594 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5291/api/Habit/5/log - 405 0 null 1.5207ms
+2026-02-25 09:32:05.747 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5291/api/Habit - null null
+2026-02-25 09:32:05.747 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Habit'
+2026-02-25 09:32:05.747 +05:30 [DBG] Endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api)' with route pattern 'api/Habit' is valid for the request path '/api/Habit'
+2026-02-25 09:32:05.747 +05:30 [DBG] Request matched endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api)'
+2026-02-25 09:32:05.747 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-02-25 09:32:05.748 +05:30 [DBG] Successfully validated the token.
+2026-02-25 09:32:05.748 +05:30 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-02-25 09:32:05.748 +05:30 [DBG] Authorization was successful.
+2026-02-25 09:32:05.748 +05:30 [INF] Executing endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api)'
+2026-02-25 09:32:05.748 +05:30 [INF] Route matched with {action = "Get", controller = "Habit"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get() on controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api).
+2026-02-25 09:32:05.748 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-02-25 09:32:05.748 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-02-25 09:32:05.748 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-02-25 09:32:05.748 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-02-25 09:32:05.748 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-02-25 09:32:05.748 +05:30 [DBG] Executing controller factory for controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api)
+2026-02-25 09:32:05.748 +05:30 [DBG] Executed controller factory for controller TaskHabitTracker.Api.Controllers.HabitController (TaskHabitTracker.Api)
+2026-02-25 09:32:05.749 +05:30 [INF] Get habits endpoint called by UserId 4
+2026-02-25 09:32:05.749 +05:30 [INF] Fetching habits for UserId 4
+2026-02-25 09:32:05.755 +05:30 [DBG] Entity Framework Core 10.0.3 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:10.0.3' with options: EngineType=SqlServer 
+2026-02-25 09:32:05.755 +05:30 [DBG] Creating DbConnection.
+2026-02-25 09:32:05.755 +05:30 [DBG] Created DbConnection. (0ms).
+2026-02-25 09:32:05.755 +05:30 [DBG] Opening connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:32:05.756 +05:30 [DBG] Opened connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:32:05.756 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-02-25 09:32:05.756 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:32:05.756 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-02-25 09:32:05.756 +05:30 [DBG] Executing DbCommand [Parameters=[@userId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [h].[Id], [h].[CurrentStreak], [h].[LastCompletedAt], [h].[Name], [h].[UserId]
+FROM [Habits] AS [h]
+WHERE [h].[UserId] = @userId
+2026-02-25 09:32:05.759 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@userId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [h].[Id], [h].[CurrentStreak], [h].[LastCompletedAt], [h].[Name], [h].[UserId]
+FROM [Habits] AS [h]
+WHERE [h].[UserId] = @userId
+2026-02-25 09:32:05.762 +05:30 [DBG] Context 'AppDbContext' started tracking 'Habit' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-02-25 09:32:05.762 +05:30 [DBG] Closing data reader to 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:32:05.762 +05:30 [DBG] A data reader for 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' is being disposed after spending 3ms reading results.
+2026-02-25 09:32:05.774 +05:30 [DBG] Closing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:32:05.774 +05:30 [DBG] Closed connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS' (11ms).
+2026-02-25 09:32:05.775 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-02-25 09:32:05.775 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-02-25 09:32:05.775 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-02-25 09:32:05.775 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-02-25 09:32:05.775 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-02-25 09:32:05.775 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskHabitTracker.Api.DTOs.Habits.HabitResponseDto, TaskHabitTracker.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 09:32:05.781 +05:30 [INF] Executed action TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api) in 32.6387ms
+2026-02-25 09:32:05.781 +05:30 [INF] Executed endpoint 'TaskHabitTracker.Api.Controllers.HabitController.Get (TaskHabitTracker.Api)'
+2026-02-25 09:32:05.781 +05:30 [DBG] Connection id "0HNJK493S4UGA" completed keep alive response.
+2026-02-25 09:32:05.781 +05:30 [DBG] 'AppDbContext' disposed.
+2026-02-25 09:32:05.781 +05:30 [DBG] Disposing connection to database 'TaskHabitTrackerAPIDb' on server 'localhost\SQLEXPRESS'.
+2026-02-25 09:32:05.781 +05:30 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-02-25 09:32:05.781 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5291/api/Habit - 200 null application/json; charset=utf-8 34.4548ms
+2026-02-25 09:32:14.344 +05:30 [DBG] Connection id "0HNJK493S4UGB" received FIN.
+2026-02-25 09:32:14.345 +05:30 [DBG] Connection id "0HNJK493S4UGA" received FIN.
+2026-02-25 09:32:14.345 +05:30 [DBG] Connection id "0HNJK493S4UGB" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-25 09:32:14.352 +05:30 [DBG] Connection id "0HNJK493S4UGB" disconnecting.
+2026-02-25 09:32:14.352 +05:30 [DBG] Connection id "0HNJK493S4UGA" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-02-25 09:32:14.352 +05:30 [DBG] Connection id "0HNJK493S4UGB" stopped.
+2026-02-25 09:32:14.352 +05:30 [DBG] Connection id "0HNJK493S4UGA" disconnecting.
+2026-02-25 09:32:14.353 +05:30 [DBG] Connection id "0HNJK493S4UGA" stopped.
